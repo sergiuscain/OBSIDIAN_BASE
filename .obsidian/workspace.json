@@ -171,8 +171,13 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "94231e08d89de4b6",
+  "active": "525c3de497348018",
   "lastOpenFiles": [
+    "{074A91B8-07D5-4033-8D9B-958A5C674312}.png",
+    "Docker/Основные команды/run.md",
+    "Мой проект/Просто забавный скрин.md",
+    "Мой проект",
+    "Docker/_Docker ~ MENU.md",
     "Поиск работы/_Поиск работы ~ Menu.md",
     "Поиск работы/Обучалки всякие.md",
     "Поиск работы/Стажировки.md",
@@ -202,15 +207,10 @@
     "Поиск работы/Вопросы для подготовки к собеседованию.md",
     "Без названия 1.base",
     "Docker/Docker Compose.md",
-    "Docker/_Docker ~ MENU.md",
-    "Docker/GitHub Actions.md",
-    "Docker/Dockerfile.md",
-    "Docker/Docker network.md",
     "Алгоритмы",
     "Docker/Основные команды",
     "Docker",
     "Поиск работы/Resume.html",
-    "Поиск работы/Resume.txt",
     "Untitled.canvas",
     "Vibe-Room-.jpeg"
   ]
