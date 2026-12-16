@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "Обучалки всякие"
             }
+          },
+          {
+            "id": "a935a7847709fbcd",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Image/прикол.png"
+              },
+              "icon": "lucide-image",
+              "title": "прикол"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -173,11 +186,12 @@
   },
   "active": "525c3de497348018",
   "lastOpenFiles": [
-    "{074A91B8-07D5-4033-8D9B-958A5C674312}.png",
+    "Docker/Основные команды/Основные команды.md",
+    "Docker/_Docker ~ MENU.md",
+    "Image/прикол.png",
     "Docker/Основные команды/run.md",
     "Мой проект/Просто забавный скрин.md",
     "Мой проект",
-    "Docker/_Docker ~ MENU.md",
     "Поиск работы/_Поиск работы ~ Menu.md",
     "Поиск работы/Обучалки всякие.md",
     "Поиск работы/Стажировки.md",

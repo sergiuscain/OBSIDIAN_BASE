@@ -4,5 +4,6 @@
   "baseFontSize": 19,
   "interfaceFontFamily": "Arial,Bahnschrift",
   "baseFontSizeAction": false,
-  "textFontFamily": "Arial Black"
+  "textFontFamily": "Arial Black",
+  "showRibbon": true
 }
