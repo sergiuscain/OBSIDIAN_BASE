@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "d60e6acd9c7d66f3",
+        "id": "0e73dc473972143b",
         "type": "tabs",
         "children": [
           {
-            "id": "d9dd635d53e10106",
+            "id": "bafd049a81d9e551",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -167,8 +167,9 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "d9dd635d53e10106",
+  "active": "bafd049a81d9e551",
   "lastOpenFiles": [
+    "1С/4. Имя и синоним.md",
     "1С/1. Основы.md",
     "1С/3. Метаданные.md",
     "1С/2. Режимы запуска.md",
@@ -200,7 +201,6 @@
     "UNIX/Удаленный доступ.md",
     "Без названия.base",
     "UNIX/Ssh.md",
-    "README.md",
     "Untitled.base",
     "Image/i.webp",
     "Image/SQLJOIN.jpg",
